@@ -1,7 +1,9 @@
 {
- "status": "offseason",
- "note": "The winter weather factor applies December to April.",
- "updated": "2026-11-30T03:22:05+00:00",
+ "status": "early",
+ "season": "2026-27",
+ "days": 0,
+ "note": "Not enough of this winter yet.",
+ "updated": "2026-12-01T00:04:59+00:00",
  "source": "Open-Meteo historical weather (ERA5), CC BY 4.0",
  "method": "Maryland average of 6 points; this winter so far vs the same days of the 1991-2020 winters"
 }
