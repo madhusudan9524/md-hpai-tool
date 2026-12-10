@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:29:07+00:00",
+ "updated": "2026-12-10T10:19:49+00:00",
  "wild": [
   {
    "state": "Delaware",
@@ -119,12 +119,12 @@
    "date": "2026-11-20",
    "source": "Delaware Department of Agriculture",
    "kind": "wild",
-   "status": "confirmed",
+   "status": null,
    "county": "Kent",
    "state": "Delaware",
    "flock_type": null,
    "birds": null,
-   "summary": "USDA-APHIS surveillance detected Delaware's first fall 2026 HPAI case in migratory waterfowl at Little Creek Wildlife Area.",
+   "summary": "HPAI was detected in migratory waterfowl at Little Creek Wildlife Area during routine USDA-APHIS surveillance, the state's first fall 2026 detection.",
    "method": "ai"
   },
   {
@@ -138,7 +138,7 @@
    "state": "Delaware",
    "flock_type": "Commercial poultry",
    "birds": null,
-   "summary": "Delaware announced a presumptive positive H5 HPAI case in a Sussex County commercial poultry flock, which is being depopulated.",
+   "summary": "Delaware announced a presumptive positive H5 HPAI case in a Sussex County commercial poultry flock, which is quarantined and being depopulated.",
    "method": "ai"
   },
   {
@@ -152,7 +152,7 @@
    "state": "Delaware",
    "flock_type": null,
    "birds": null,
-   "summary": "Delaware Department of Agriculture urges poultry owners to follow biosecurity and safety practices as avian influenza season begins.",
+   "summary": "Delaware Department of Agriculture reminds residents to practice poultry safety as avian influenza risk rises with colder weather and migratory season.",
    "method": "ai"
   }
  ],
@@ -165,7 +165,7 @@
    "flock": "Commercial poultry",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Delaware announced a presumptive positive H5 HPAI case in a Sussex County commercial poultry flock, which is being depopulated.",
+   "status_text": "Delaware announced a presumptive positive H5 HPAI case in a Sussex County commercial poultry flock, which is quarantined and being depopulated.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/11/20/delaware-announces-presumptive-positive-avian-influenza-case-in-sussex-county-commercial-flock/",
    "auto": true,
@@ -2847,7 +2847,7 @@
    "flock": "Commercial poultry",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Delaware announced a presumptive positive H5 HPAI case in a Sussex County commercial poultry flock, which is being depopulated.",
+   "status_text": "Delaware announced a presumptive positive H5 HPAI case in a Sussex County commercial poultry flock, which is quarantined and being depopulated.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/11/20/delaware-announces-presumptive-positive-avian-influenza-case-in-sussex-county-commercial-flock/",
    "auto": true,
@@ -2875,7 +2875,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary testing found H5 avian influenza in a Kent County commercial broiler flock; the premises are quarantined and birds are being depopulated.",
+   "status_text": "Delaware reported a presumptive positive H5 HPAI case in a Kent County commercial broiler flock, which is being depopulated.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/01/10/delaware-announces-presumptive-positive-avian-influenza-case-in-kent-county-commercial-flock/",
    "auto": true,
@@ -2903,7 +2903,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary testing of a Kent County commercial broiler flock returned presumptive positive H5; samples sent to NVSL for confirmation.",
+   "status_text": "Preliminary testing found presumptive positive H5 avian influenza in a commercial broiler flock in Kent County, with samples sent to USDA NVSL for confirmation.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2025/01/03/delaware-announces-first-presumptive-positive-h5-avian-influenza-case-detected-on-kent-county-farm-in-2025/",
    "auto": true,
@@ -2917,7 +2917,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "A commercial broiler flock in Caroline County, Maryland preliminarily tested positive for HPAI; USDA NVSL confirmation is pending.",
+   "status_text": "A commercial broiler flock in Caroline County, Maryland, preliminarily tested positive for HPAI; USDA NVSL confirmation is pending.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2023/11/21/delaware-poultry-owners-urged-to-take-precautions-due-to-hpai-on-delmarva/",
    "auto": true,
@@ -2931,7 +2931,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "confirmed",
-   "status_text": "USDA's National Veterinary Services Laboratory confirmed HPAI H5N1 in a commercial broiler farm in Kent County, Delaware.",
+   "status_text": "Federal testing confirmed highly pathogenic H5N1 avian influenza at a commercial broiler farm in Kent County, Delaware.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2022/03/17/first-case-of-avian-influenza-detected-on-kent-county-delaware-farm/",
    "auto": true,
