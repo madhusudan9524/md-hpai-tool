@@ -1,7 +1,7 @@
 {
  "status": "error",
  "note": "HTTP Error 429: Too Many Requests",
- "updated": "2026-12-14T02:29:49+00:00",
+ "updated": "2026-12-14T09:58:59+00:00",
  "source": "Open-Meteo historical weather (ERA5), CC BY 4.0",
  "method": "Maryland average of 6 points; this winter so far vs the same days of the 1991-2020 winters"
 }
