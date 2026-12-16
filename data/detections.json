@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:47:10+00:00",
+ "updated": "2026-12-16T20:16:03+00:00",
  "wild": [
   {
    "state": "Delaware",
@@ -122,9 +122,9 @@
    "status": "confirmed",
    "county": "Kent",
    "state": "Delaware",
-   "flock_type": null,
+   "flock_type": "Migratory waterfowl",
    "birds": null,
-   "summary": "USDA-APHIS detected HPAI in migratory waterfowl at Little Creek Wildlife Area during surveillance in Delaware's opening duck season.",
+   "summary": "USDA-APHIS detected Delaware's first fall 2026 HPAI case in migratory waterfowl at Little Creek Wildlife Area during routine surveillance.",
    "method": "ai"
   },
   {
@@ -166,7 +166,7 @@
    "state": "Maryland",
    "flock_type": "Commercial broiler",
    "birds": null,
-   "summary": "Preliminary state testing found H5N1 avian influenza in a commercial broiler flock in Worcester County; NVSL confirmation pending.",
+   "summary": "Preliminary state testing detected H5N1 avian influenza at a commercial broiler operation in Worcester County; NVSL confirmation is pending and the flock is being depopulated.",
    "method": "ai"
   }
  ],
@@ -193,7 +193,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary state testing found H5N1 avian influenza in a commercial broiler flock in Worcester County; NVSL confirmation pending.",
+   "status_text": "Preliminary state testing detected H5N1 avian influenza at a commercial broiler operation in Worcester County; NVSL confirmation is pending and the flock is being depopulated.",
    "source": "Maryland Department of Agriculture",
    "url": "https://mda.maryland.gov/news/press-releases/preliminary-testing-confirms-highly-pathogenic-avian-influenza-worcester-county",
    "auto": true,
@@ -2877,7 +2877,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary state testing found H5N1 avian influenza in a commercial broiler flock in Worcester County; NVSL confirmation pending.",
+   "status_text": "Preliminary state testing detected H5N1 avian influenza at a commercial broiler operation in Worcester County; NVSL confirmation is pending and the flock is being depopulated.",
    "source": "Maryland Department of Agriculture",
    "url": "https://mda.maryland.gov/news/press-releases/preliminary-testing-confirms-highly-pathogenic-avian-influenza-worcester-county",
    "auto": true,
@@ -2891,7 +2891,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Delaware reported a presumptive positive H5 HPAI case in a Kent County commercial broiler flock, which is being depopulated.",
+   "status_text": "Delaware reported a presumptive positive H5 avian influenza case in a Kent County commercial broiler flock, which is being depopulated.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/01/10/delaware-announces-presumptive-positive-avian-influenza-case-in-kent-county-commercial-flock/",
    "auto": true,
@@ -2933,7 +2933,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "A commercial broiler flock in Caroline County, Maryland, preliminarily tested positive for HPAI; USDA NVSL confirmation is pending.",
+   "status_text": "A commercial broiler flock in Caroline County, Maryland, preliminarily tested positive for HPAI; USDA confirmation is pending.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2023/11/21/delaware-poultry-owners-urged-to-take-precautions-due-to-hpai-on-delmarva/",
    "auto": true,
@@ -2947,7 +2947,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "confirmed",
-   "status_text": "Federal testing confirmed highly pathogenic H5N1 avian influenza at a commercial broiler farm in Kent County, Delaware.",
+   "status_text": "Federal testing confirmed HPAI H5N1 in a commercial broiler farm in Kent County, Delaware.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2022/03/17/first-case-of-avian-influenza-detected-on-kent-county-delaware-farm/",
    "auto": true,
