@@ -1,15 +1,15 @@
 {
  "status": "ok",
  "season": "2026-27",
- "days": 10,
- "tempC": 8.72,
- "precipMmDay": 4.68,
- "normalTempC": 5.4,
- "normalPrecipMmDay": 3.32,
+ "days": 11,
+ "tempC": 8.64,
+ "precipMmDay": 4.35,
+ "normalTempC": 5.32,
+ "normalPrecipMmDay": 3.42,
  "years": 30,
- "zT": 1.046,
- "zP": 0.662,
- "updated": "2026-12-16T05:02:34+00:00",
+ "zT": 1.103,
+ "zP": 0.468,
+ "updated": "2026-12-17T17:14:50+00:00",
  "source": "Open-Meteo historical weather (ERA5), CC BY 4.0",
  "method": "Maryland average of 6 points; this winter so far vs the same days of the 1991-2020 winters"
 }
