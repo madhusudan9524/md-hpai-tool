@@ -1,117 +1,6 @@
 {
- "updated": "2026-12-16T20:16:03+00:00",
- "wild": [
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.57432,
-   "lat": 39.05974,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.55944,
-   "lat": 39.06055,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.54684,
-   "lat": 39.10897,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.59316,
-   "lat": 39.11221,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.51552,
-   "lat": 39.10627,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.54048,
-   "lat": 39.14191,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.52272,
-   "lat": 39.09817,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.55056,
-   "lat": 39.07144,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.57228,
-   "lat": 39.10942,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.4848,
-   "lat": 39.05353,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2026-11-18",
-   "strain": "EA H5",
-   "lon": -75.56784,
-   "lat": 39.13093,
-   "source": "USDA APHIS"
-  }
- ],
+ "updated": "2026-12-17T02:15:41+00:00",
+ "wild": [],
  "notices": [
   {
    "title": "DNREC Announces First Fall 2026 Avian Influenza Cases Detected in Delaware Migratory Waterfowl",
@@ -122,9 +11,9 @@
    "status": "confirmed",
    "county": "Kent",
    "state": "Delaware",
-   "flock_type": "Migratory waterfowl",
+   "flock_type": null,
    "birds": null,
-   "summary": "USDA-APHIS detected Delaware's first fall 2026 HPAI case in migratory waterfowl at Little Creek Wildlife Area during routine surveillance.",
+   "summary": "USDA-APHIS detected Delaware's first fall 2026 HPAI case in migratory waterfowl at Little Creek Wildlife Area during duck season surveillance.",
    "method": "ai"
   },
   {
@@ -152,7 +41,7 @@
    "state": "Delaware",
    "flock_type": null,
    "birds": null,
-   "summary": "Delaware Department of Agriculture reminds residents about poultry safety as avian influenza season begins with colder temperatures and migratory birds.",
+   "summary": "Delaware Department of Agriculture reminds residents of poultry safety tips as avian influenza season approaches with colder weather.",
    "method": "ai"
   },
   {
@@ -166,7 +55,7 @@
    "state": "Maryland",
    "flock_type": "Commercial broiler",
    "birds": null,
-   "summary": "Preliminary state testing detected H5N1 avian influenza at a commercial broiler operation in Worcester County; NVSL confirmation is pending and the flock is being depopulated.",
+   "summary": "Preliminary state testing found H5N1 avian influenza in a commercial broiler operation in Worcester County; the flock is being depopulated.",
    "method": "ai"
   }
  ],
@@ -193,7 +82,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary state testing detected H5N1 avian influenza at a commercial broiler operation in Worcester County; NVSL confirmation is pending and the flock is being depopulated.",
+   "status_text": "Preliminary state testing found H5N1 avian influenza in a commercial broiler operation in Worcester County; the flock is being depopulated.",
    "source": "Maryland Department of Agriculture",
    "url": "https://mda.maryland.gov/news/press-releases/preliminary-testing-confirms-highly-pathogenic-avian-influenza-worcester-county",
    "auto": true,
@@ -752,46 +641,6 @@
    "strain": "EA H5N1",
    "lon": -75.4204,
    "lat": 38.69067,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Anne Arundel",
-   "species": "Black vulture",
-   "date": "2025-12-16",
-   "strain": "EA/AM H5N1",
-   "lon": -76.67656,
-   "lat": 38.96055,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Calvert",
-   "species": "Black vulture",
-   "date": "2025-12-16",
-   "strain": "EA/AM H5N1",
-   "lon": -76.54248,
-   "lat": 38.56877,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Anne Arundel",
-   "species": "Black vulture",
-   "date": "2025-12-16",
-   "strain": "EA/AM H5N1",
-   "lon": -76.62724,
-   "lat": 38.94876,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Anne Arundel",
-   "species": "Black vulture",
-   "date": "2025-12-16",
-   "strain": "EA/AM H5N1",
-   "lon": -76.56076,
-   "lat": 38.9826,
    "source": "USDA APHIS"
   }
  ],
@@ -2877,7 +2726,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary state testing detected H5N1 avian influenza at a commercial broiler operation in Worcester County; NVSL confirmation is pending and the flock is being depopulated.",
+   "status_text": "Preliminary state testing found H5N1 avian influenza in a commercial broiler operation in Worcester County; the flock is being depopulated.",
    "source": "Maryland Department of Agriculture",
    "url": "https://mda.maryland.gov/news/press-releases/preliminary-testing-confirms-highly-pathogenic-avian-influenza-worcester-county",
    "auto": true,
@@ -2891,7 +2740,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Delaware reported a presumptive positive H5 avian influenza case in a Kent County commercial broiler flock, which is being depopulated.",
+   "status_text": "Preliminary testing found H5 avian influenza in a Kent County commercial broiler flock; the premises is quarantined and birds are being depopulated.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/01/10/delaware-announces-presumptive-positive-avian-influenza-case-in-kent-county-commercial-flock/",
    "auto": true,
@@ -2919,7 +2768,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary testing of a Kent County commercial broiler flock returned presumptive positive H5; samples sent to USDA NVSL for confirmation.",
+   "status_text": "Delaware reports a presumptive positive H5 avian influenza case in a Kent County commercial broiler flock, with samples sent to USDA NVSL for confirmation.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2025/01/03/delaware-announces-first-presumptive-positive-h5-avian-influenza-case-detected-on-kent-county-farm-in-2025/",
    "auto": true,
@@ -2933,7 +2782,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "preliminary",
-   "status_text": "A commercial broiler flock in Caroline County, Maryland, preliminarily tested positive for HPAI; USDA confirmation is pending.",
+   "status_text": "A commercial broiler flock in Caroline County, Maryland, preliminarily tested positive for HPAI; USDA NVSL confirmation is pending.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2023/11/21/delaware-poultry-owners-urged-to-take-precautions-due-to-hpai-on-delmarva/",
    "auto": true,
@@ -2947,7 +2796,7 @@
    "flock": "Commercial broiler",
    "birds": null,
    "status": "confirmed",
-   "status_text": "Federal testing confirmed HPAI H5N1 in a commercial broiler farm in Kent County, Delaware.",
+   "status_text": "Federal testing confirmed highly pathogenic H5N1 avian influenza at a commercial broiler farm in Kent County, Delaware.",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2022/03/17/first-case-of-avian-influenza-detected-on-kent-county-delaware-farm/",
    "auto": true,
