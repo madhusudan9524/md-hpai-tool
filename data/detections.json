@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:25:19+00:00",
+ "updated": "2026-12-18T16:45:41+00:00",
  "wild": [],
  "notices": [
   {
@@ -8,13 +8,10 @@
    "date": "2026-11-20",
    "source": "Delaware Department of Agriculture",
    "kind": "wild",
-   "status": "confirmed",
+   "status": null,
    "county": "Kent",
    "state": "Delaware",
-   "flock_type": null,
-   "birds": null,
-   "summary": "USDA-APHIS surveillance found Delaware's first fall 2026 HPAI detection in migratory waterfowl at Little Creek Wildlife Area in Kent County.",
-   "method": "ai"
+   "method": "rules"
   },
   {
    "title": "Delaware announces presumptive positive avian influenza case in Sussex County commercial flock",
@@ -25,10 +22,7 @@
    "status": "preliminary",
    "county": "Sussex",
    "state": "Delaware",
-   "flock_type": "Commercial poultry",
-   "birds": null,
-   "summary": "Delaware reports a presumptive positive H5 HPAI case in a Sussex County commercial flock; the premises is quarantined and birds are being depopulated.",
-   "method": "ai"
+   "method": "rules"
   },
   {
    "title": "Delaware Department of Agriculture reminds residents of poultry safety tips as avian influenza season arrives",
@@ -39,10 +33,7 @@
    "status": null,
    "county": null,
    "state": "Delaware",
-   "flock_type": null,
-   "birds": null,
-   "summary": "Delaware Agriculture reminds residents to follow poultry safety practices as avian influenza season begins with colder temperatures.",
-   "method": "ai"
+   "method": "rules"
   },
   {
    "title": "Preliminary Testing Confirms Highly Pathogenic Avian Influenza in Worcester County",
@@ -53,10 +44,7 @@
    "status": "preliminary",
    "county": "Worcester",
    "state": "Maryland",
-   "flock_type": "Commercial broiler",
-   "birds": null,
-   "summary": "Preliminary state testing found H5N1 avian influenza in a commercial broiler flock in Worcester County; NVSL confirmation is pending.",
-   "method": "ai"
+   "method": "rules"
   }
  ],
  "commercial": [
@@ -65,32 +53,64 @@
    "state": "Delaware",
    "county": "Sussex",
    "date": "2026-11-20",
-   "flock": "Commercial poultry",
+   "flock": "Commercial flock",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Delaware reports a presumptive positive H5 HPAI case in a Sussex County commercial flock; the premises is quarantined and birds are being depopulated.",
+   "status_text": "",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/11/20/delaware-announces-presumptive-positive-avian-influenza-case-in-sussex-county-commercial-flock/",
    "auto": true,
-   "method": "ai"
+   "method": "rules"
   },
   {
    "id": "auto-c21f7982",
    "state": "Maryland",
    "county": "Worcester",
    "date": "2026-11-11",
-   "flock": "Commercial broiler",
+   "flock": "Commercial flock",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary state testing found H5N1 avian influenza in a commercial broiler flock in Worcester County; NVSL confirmation is pending.",
+   "status_text": "",
    "source": "Maryland Department of Agriculture",
    "url": "https://mda.maryland.gov/news/press-releases/preliminary-testing-confirms-highly-pathogenic-avian-influenza-worcester-county",
    "auto": true,
-   "method": "ai"
+   "method": "rules"
   }
  ],
  "problems": [
-  "VDACS: no VDACS list page reachable"
+  "VDACS: no VDACS list page reachable",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgPsokyHjenDvt4YDC\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgQFt9iP81dcoYhFTz\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgQdho7aSGzXiDZ2fj\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgR41XQD6qKRF6SnoJ\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgRWn6VoukxHjTqjRT\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgRuMM3EsgEH6EE5og\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgSTanKaQpjnQwKcVe\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgSttMoGEupAJNeAAj\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgTHCkzUE9x4L57LPd\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgTiFXM5X8Kmnqzqbs\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgU7oXPQ1RHdHskcE1\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgUXcWWGi1pGj79ruo\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgUvRAX14f2DK4v3cF\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgVKUVtPjPKjvewhu1\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgVm21yBMounCqXf26\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgWB5DGbhEJCZThBKi\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgWdrLJXULvAjLRdc2\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgX3B2HdWkopABLF6q\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgXQk7niXz7zT9Bc6W\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgXoZBY9bGDVnEMU71\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgYC7zFZ4cNUcn5drM\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgYZCovCJLkHAS1CoT\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgYvHHvpWrgWGCVdjD\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgZJbioMugh1Yj8u5c\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgZguZLnqYxBt5CEiU\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9Xga5ESBS3gUD12oVm4\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgaXWq2dUdnivxRd8q\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgawKcQqE7R86Msn5C\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgbJ9nw1hXgCk1iKSM\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgbkRqnSC2Gwvxwgxj\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9Xgc8WPzqL2NrzfpwkD\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgcbYFC1rxPettD5QS\"}); used keyword rules"
  ],
  "wild_year": [
   {
@@ -2709,42 +2729,42 @@
    "state": "Delaware",
    "county": "Sussex",
    "date": "2026-11-20",
-   "flock": "Commercial poultry",
+   "flock": "Commercial flock",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Delaware reports a presumptive positive H5 HPAI case in a Sussex County commercial flock; the premises is quarantined and birds are being depopulated.",
+   "status_text": "",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/11/20/delaware-announces-presumptive-positive-avian-influenza-case-in-sussex-county-commercial-flock/",
    "auto": true,
-   "method": "ai"
+   "method": "rules"
   },
   {
    "id": "auto-c21f7982",
    "state": "Maryland",
    "county": "Worcester",
    "date": "2026-11-11",
-   "flock": "Commercial broiler",
+   "flock": "Commercial flock",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary state testing found H5N1 avian influenza in a commercial broiler flock in Worcester County; NVSL confirmation is pending.",
+   "status_text": "",
    "source": "Maryland Department of Agriculture",
    "url": "https://mda.maryland.gov/news/press-releases/preliminary-testing-confirms-highly-pathogenic-avian-influenza-worcester-county",
    "auto": true,
-   "method": "ai"
+   "method": "rules"
   },
   {
    "id": "auto-a33387fe",
    "state": "Delaware",
    "county": "Kent",
    "date": "2026-01-10",
-   "flock": "Commercial broiler",
+   "flock": "Commercial flock",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary testing found presumptive H5 avian influenza in a Kent County commercial broiler flock, which is being depopulated.",
+   "status_text": "",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2026/01/10/delaware-announces-presumptive-positive-avian-influenza-case-in-kent-county-commercial-flock/",
    "auto": true,
-   "method": "ai"
+   "method": "rules"
   },
   {
    "id": "auto-e9da8c48",
@@ -2765,14 +2785,14 @@
    "state": "Delaware",
    "county": "Kent",
    "date": "2025-01-03",
-   "flock": "Commercial broiler",
+   "flock": "Commercial flock",
    "birds": null,
    "status": "preliminary",
-   "status_text": "Preliminary testing found presumptive positive H5 avian influenza in a Kent County commercial broiler flock; samples are going to USDA NVSL for confirmation.",
+   "status_text": "",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2025/01/03/delaware-announces-first-presumptive-positive-h5-avian-influenza-case-detected-on-kent-county-farm-in-2025/",
    "auto": true,
-   "method": "ai"
+   "method": "rules"
   },
   {
    "id": "auto-d4e515f0",
@@ -2793,14 +2813,14 @@
    "state": "Delaware",
    "county": "Kent",
    "date": "2022-03-17",
-   "flock": "Commercial broiler",
+   "flock": "Commercial flock",
    "birds": null,
    "status": "confirmed",
-   "status_text": "Federal testing confirmed HPAI H5N1 in a commercial broiler farm in Kent County, Delaware, the state's first case.",
+   "status_text": "",
    "source": "Delaware Department of Agriculture",
    "url": "https://news.delaware.gov/2022/03/17/first-case-of-avian-influenza-detected-on-kent-county-delaware-farm/",
    "auto": true,
-   "method": "ai"
+   "method": "rules"
   }
  ]
 }
