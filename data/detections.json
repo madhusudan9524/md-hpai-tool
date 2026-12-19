@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:45:41+00:00",
+ "updated": "2026-12-19T01:11:28+00:00",
  "wild": [],
  "notices": [
   {
@@ -79,38 +79,38 @@
  ],
  "problems": [
   "VDACS: no VDACS list page reachable",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgPsokyHjenDvt4YDC\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgQFt9iP81dcoYhFTz\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgQdho7aSGzXiDZ2fj\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgR41XQD6qKRF6SnoJ\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgRWn6VoukxHjTqjRT\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgRuMM3EsgEH6EE5og\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgSTanKaQpjnQwKcVe\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgSttMoGEupAJNeAAj\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgTHCkzUE9x4L57LPd\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgTiFXM5X8Kmnqzqbs\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgU7oXPQ1RHdHskcE1\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgUXcWWGi1pGj79ruo\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgUvRAX14f2DK4v3cF\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgVKUVtPjPKjvewhu1\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgVm21yBMounCqXf26\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgWB5DGbhEJCZThBKi\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgWdrLJXULvAjLRdc2\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgX3B2HdWkopABLF6q\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgXQk7niXz7zT9Bc6W\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgXoZBY9bGDVnEMU71\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgYC7zFZ4cNUcn5drM\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgYZCovCJLkHAS1CoT\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgYvHHvpWrgWGCVdjD\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgZJbioMugh1Yj8u5c\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgZguZLnqYxBt5CEiU\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9Xga5ESBS3gUD12oVm4\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgaXWq2dUdnivxRd8q\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgawKcQqE7R86Msn5C\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgbJ9nw1hXgCk1iKSM\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgbkRqnSC2Gwvxwgxj\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9Xgc8WPzqL2NrzfpwkD\"}); used keyword rules",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XgcbYFC1rxPettD5QS\"}); used keyword rules"
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFCbFusJfD6Qp4jPuP\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFCtc7zerjmkBavniC\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFDBicXWD8nqXxYdFh\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFDUL3XVGU79nJVuKE\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFDkCVwcZhbvi2Skcv\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFE1KxdL5X6RofLkSF\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFEJCGyUoEwU39WJ68\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFEbYkQGwJj6zKLJg2\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFEsRB8AySMQRWcf9A\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFF9HdYK9MSfCYHCk6\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFFSu3yx58zRPhmBsz\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFFiX44S6QUGipeQVW\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFFzdpHNehmpQ9is14\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFGJzK8Dh6wiX6edAv\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFGaMjcPcaUomAvuzK\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFGqjgfymLvjABaFNR\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFH7NCzVDtFNuAviXo\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFHNykCg1Lj7FdPZP6\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFHeMUTP6HoKLRVoG9\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFHvUux4ng2jxbxWFU\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFJD6EiFdnUs2kjDCB\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFJUxUxWbhKVQrmqD8\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFJmKpYZNxuDamzBaK\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFK6fnykUnvzXZJBnZ\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFKR2SseoY5gdNBAk1\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFKisw6WPAZtJYsmvE\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFKzz8BmVzAwCFsTGW\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFLGcYVD8Wxg3HcUxB\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFLYjCTmkCZuWWGBjH\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFLrq5azPas6kRP6C3\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFM8xTt8mgCxJ4D3es\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACFMRZjyNK9dNfm14XS\"}); used keyword rules"
  ],
  "wild_year": [
   {
@@ -375,22 +375,12 @@
   },
   {
    "state": "Maryland",
-   "county": "Kent",
-   "species": "Canada goose",
-   "date": "2026-03-03",
-   "strain": "EA/AM H5N1",
-   "lon": -76.10552,
-   "lat": 39.18443,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
    "county": "Queen Anne's",
    "species": "Canada goose",
    "date": "2026-03-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.09832,
-   "lat": 39.09118,
+   "lon": -76.08356,
+   "lat": 39.05383,
    "source": "USDA APHIS"
   },
   {
@@ -399,48 +389,28 @@
    "species": "Canada goose",
    "date": "2026-03-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.08884,
-   "lat": 39.15293,
+   "lon": -76.0754,
+   "lat": 39.16373,
    "source": "USDA APHIS"
   },
   {
    "state": "Maryland",
-   "county": "Harford",
-   "species": "Black vulture",
-   "date": "2026-02-26",
+   "county": "Kent",
+   "species": "Canada goose",
+   "date": "2026-03-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.36774,
-   "lat": 39.53409,
+   "lon": -76.124,
+   "lat": 39.19397,
    "source": "USDA APHIS"
   },
   {
    "state": "Maryland",
-   "county": "Harford",
+   "county": "Charles",
    "species": "Black vulture",
    "date": "2026-02-26",
    "strain": "EA/AM H5N1",
-   "lon": -76.31878,
-   "lat": 39.53256,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Harford",
-   "species": "Black vulture",
-   "date": "2026-02-26",
-   "strain": "EA/AM H5N1",
-   "lon": -76.30258,
-   "lat": 39.53238,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Harford",
-   "species": "Black vulture",
-   "date": "2026-02-26",
-   "strain": "EA/AM H5N1",
-   "lon": -76.28698,
-   "lat": 39.50997,
+   "lon": -77.00498,
+   "lat": 38.47066,
    "source": "USDA APHIS"
   },
   {
@@ -455,12 +425,12 @@
   },
   {
    "state": "Maryland",
-   "county": "Charles",
+   "county": "St. Mary's",
    "species": "Black vulture",
    "date": "2026-02-26",
    "strain": "EA/AM H5N1",
-   "lon": -76.97534,
-   "lat": 38.44024,
+   "lon": -76.56112,
+   "lat": 38.24994,
    "source": "USDA APHIS"
   },
   {
@@ -475,12 +445,42 @@
   },
   {
    "state": "Maryland",
-   "county": "St. Mary's",
+   "county": "Harford",
    "species": "Black vulture",
    "date": "2026-02-26",
    "strain": "EA/AM H5N1",
-   "lon": -76.55188,
-   "lat": 38.25948,
+   "lon": -76.31614,
+   "lat": 39.50961,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Harford",
+   "species": "Black vulture",
+   "date": "2026-02-26",
+   "strain": "EA/AM H5N1",
+   "lon": -76.34266,
+   "lat": 39.52194,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Harford",
+   "species": "Black vulture",
+   "date": "2026-02-26",
+   "strain": "EA/AM H5N1",
+   "lon": -76.35154,
+   "lat": 39.51933,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Harford",
+   "species": "Black vulture",
+   "date": "2026-02-26",
+   "strain": "EA/AM H5N1",
+   "lon": -76.28506,
+   "lat": 39.47154,
    "source": "USDA APHIS"
   },
   {
@@ -489,8 +489,8 @@
    "species": "Bald eagle",
    "date": "2026-02-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.53868,
-   "lat": 38.30718,
+   "lon": -76.56148,
+   "lat": 38.25642,
    "source": "USDA APHIS"
   },
   {
@@ -499,8 +499,8 @@
    "species": "Bald eagle",
    "date": "2026-02-03",
    "strain": "EA/AM H5N1",
-   "lon": -77.22026,
-   "lat": 39.18349,
+   "lon": -77.2325,
+   "lat": 39.14938,
    "source": "USDA APHIS"
   },
   {
@@ -509,8 +509,8 @@
    "species": "Canada goose",
    "date": "2026-02-03",
    "strain": "EA/AM H5N1",
-   "lon": -77.20574,
-   "lat": 39.11887,
+   "lon": -77.16338,
+   "lat": 39.10474,
    "source": "USDA APHIS"
   },
   {
@@ -519,8 +519,8 @@
    "species": "Wood duck",
    "date": "2026-01-26",
    "strain": "EA H5",
-   "lon": -76.01538,
-   "lat": 38.4202,
+   "lon": -75.98154,
+   "lat": 38.41219,
    "source": "USDA APHIS"
   },
   {
@@ -529,8 +529,8 @@
    "species": "Wood duck",
    "date": "2026-01-26",
    "strain": "EA H5",
-   "lon": -76.03758,
-   "lat": 38.38051,
+   "lon": -75.99054,
+   "lat": 38.45152,
    "source": "USDA APHIS"
   },
   {
@@ -539,8 +539,8 @@
    "species": "Canada goose",
    "date": "2026-01-16",
    "strain": "EA/AM H5N1",
-   "lon": -75.64708,
-   "lat": 38.43043,
+   "lon": -75.5818,
+   "lat": 38.41531,
    "source": "USDA APHIS"
   },
   {
@@ -549,8 +549,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA/AM H5N1",
-   "lon": -75.95946,
-   "lat": 38.42677,
+   "lon": -75.9711,
+   "lat": 38.37295,
    "source": "USDA APHIS"
   },
   {
@@ -559,8 +559,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -75.99006,
-   "lat": 38.41741,
+   "lon": -76.01694,
+   "lat": 38.40994,
    "source": "USDA APHIS"
   },
   {
@@ -569,8 +569,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -75.97242,
-   "lat": 38.37817,
+   "lon": -76.07226,
+   "lat": 38.43379,
    "source": "USDA APHIS"
   },
   {
@@ -579,8 +579,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.0455,
-   "lat": 38.4355,
+   "lon": -76.05318,
+   "lat": 38.45296,
    "source": "USDA APHIS"
   },
   {
@@ -589,8 +589,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.06446,
-   "lat": 38.37979,
+   "lon": -75.96942,
+   "lat": 38.38501,
    "source": "USDA APHIS"
   },
   {
@@ -599,8 +599,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.00866,
-   "lat": 38.40139,
+   "lon": -76.0647,
+   "lat": 38.45242,
    "source": "USDA APHIS"
   },
   {
@@ -609,8 +609,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.02486,
-   "lat": 38.39374,
+   "lon": -75.97614,
+   "lat": 38.41912,
    "source": "USDA APHIS"
   },
   {
@@ -619,8 +619,8 @@
    "species": "Northern shoveler",
    "date": "2026-01-06",
    "strain": "EA/AM H5N1",
-   "lon": -75.5868,
-   "lat": 39.05326,
+   "lon": -75.5802,
+   "lat": 39.12661,
    "source": "USDA APHIS"
   },
   {
@@ -629,8 +629,8 @@
    "species": "American black duck",
    "date": "2026-01-06",
    "strain": "EA/AM H5N1",
-   "lon": -75.51912,
-   "lat": 39.10924,
+   "lon": -75.54348,
+   "lat": 39.0745,
    "source": "USDA APHIS"
   },
   {
@@ -639,8 +639,8 @@
    "species": "Gadwall",
    "date": "2026-01-06",
    "strain": "EA/AM H5N1",
-   "lon": -75.5934,
-   "lat": 39.05317,
+   "lon": -75.5304,
+   "lat": 39.06532,
    "source": "USDA APHIS"
   },
   {
@@ -649,8 +649,8 @@
    "species": "Bald eagle",
    "date": "2025-12-23",
    "strain": "EA H5",
-   "lon": -76.29994,
-   "lat": 39.47901,
+   "lon": -76.3327,
+   "lat": 39.552,
    "source": "USDA APHIS"
   },
   {
@@ -675,8 +675,8 @@
   111,
   384,
   306,
-  763,
-  844
+  824,
+  848
  ],
  "wild_all": [
   {
@@ -941,22 +941,12 @@
   },
   {
    "state": "Maryland",
-   "county": "Kent",
-   "species": "Canada goose",
-   "date": "2026-03-03",
-   "strain": "EA/AM H5N1",
-   "lon": -76.10552,
-   "lat": 39.18443,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
    "county": "Queen Anne's",
    "species": "Canada goose",
    "date": "2026-03-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.09832,
-   "lat": 39.09118,
+   "lon": -76.08356,
+   "lat": 39.05383,
    "source": "USDA APHIS"
   },
   {
@@ -965,48 +955,28 @@
    "species": "Canada goose",
    "date": "2026-03-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.08884,
-   "lat": 39.15293,
+   "lon": -76.0754,
+   "lat": 39.16373,
    "source": "USDA APHIS"
   },
   {
    "state": "Maryland",
-   "county": "Harford",
-   "species": "Black vulture",
-   "date": "2026-02-26",
+   "county": "Kent",
+   "species": "Canada goose",
+   "date": "2026-03-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.36774,
-   "lat": 39.53409,
+   "lon": -76.124,
+   "lat": 39.19397,
    "source": "USDA APHIS"
   },
   {
    "state": "Maryland",
-   "county": "Harford",
+   "county": "Charles",
    "species": "Black vulture",
    "date": "2026-02-26",
    "strain": "EA/AM H5N1",
-   "lon": -76.31878,
-   "lat": 39.53256,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Harford",
-   "species": "Black vulture",
-   "date": "2026-02-26",
-   "strain": "EA/AM H5N1",
-   "lon": -76.30258,
-   "lat": 39.53238,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Harford",
-   "species": "Black vulture",
-   "date": "2026-02-26",
-   "strain": "EA/AM H5N1",
-   "lon": -76.28698,
-   "lat": 39.50997,
+   "lon": -77.00498,
+   "lat": 38.47066,
    "source": "USDA APHIS"
   },
   {
@@ -1021,12 +991,12 @@
   },
   {
    "state": "Maryland",
-   "county": "Charles",
+   "county": "St. Mary's",
    "species": "Black vulture",
    "date": "2026-02-26",
    "strain": "EA/AM H5N1",
-   "lon": -76.97534,
-   "lat": 38.44024,
+   "lon": -76.56112,
+   "lat": 38.24994,
    "source": "USDA APHIS"
   },
   {
@@ -1041,12 +1011,42 @@
   },
   {
    "state": "Maryland",
-   "county": "St. Mary's",
+   "county": "Harford",
    "species": "Black vulture",
    "date": "2026-02-26",
    "strain": "EA/AM H5N1",
-   "lon": -76.55188,
-   "lat": 38.25948,
+   "lon": -76.31614,
+   "lat": 39.50961,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Harford",
+   "species": "Black vulture",
+   "date": "2026-02-26",
+   "strain": "EA/AM H5N1",
+   "lon": -76.34266,
+   "lat": 39.52194,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Harford",
+   "species": "Black vulture",
+   "date": "2026-02-26",
+   "strain": "EA/AM H5N1",
+   "lon": -76.35154,
+   "lat": 39.51933,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Harford",
+   "species": "Black vulture",
+   "date": "2026-02-26",
+   "strain": "EA/AM H5N1",
+   "lon": -76.28506,
+   "lat": 39.47154,
    "source": "USDA APHIS"
   },
   {
@@ -1055,8 +1055,8 @@
    "species": "Bald eagle",
    "date": "2026-02-03",
    "strain": "EA/AM H5N1",
-   "lon": -76.53868,
-   "lat": 38.30718,
+   "lon": -76.56148,
+   "lat": 38.25642,
    "source": "USDA APHIS"
   },
   {
@@ -1065,8 +1065,8 @@
    "species": "Bald eagle",
    "date": "2026-02-03",
    "strain": "EA/AM H5N1",
-   "lon": -77.22026,
-   "lat": 39.18349,
+   "lon": -77.2325,
+   "lat": 39.14938,
    "source": "USDA APHIS"
   },
   {
@@ -1075,8 +1075,8 @@
    "species": "Canada goose",
    "date": "2026-02-03",
    "strain": "EA/AM H5N1",
-   "lon": -77.20574,
-   "lat": 39.11887,
+   "lon": -77.16338,
+   "lat": 39.10474,
    "source": "USDA APHIS"
   },
   {
@@ -1085,8 +1085,8 @@
    "species": "Wood duck",
    "date": "2026-01-26",
    "strain": "EA H5",
-   "lon": -76.01538,
-   "lat": 38.4202,
+   "lon": -75.98154,
+   "lat": 38.41219,
    "source": "USDA APHIS"
   },
   {
@@ -1095,8 +1095,8 @@
    "species": "Wood duck",
    "date": "2026-01-26",
    "strain": "EA H5",
-   "lon": -76.03758,
-   "lat": 38.38051,
+   "lon": -75.99054,
+   "lat": 38.45152,
    "source": "USDA APHIS"
   },
   {
@@ -1105,8 +1105,8 @@
    "species": "Canada goose",
    "date": "2026-01-16",
    "strain": "EA/AM H5N1",
-   "lon": -75.64708,
-   "lat": 38.43043,
+   "lon": -75.5818,
+   "lat": 38.41531,
    "source": "USDA APHIS"
   },
   {
@@ -1115,8 +1115,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA/AM H5N1",
-   "lon": -75.95946,
-   "lat": 38.42677,
+   "lon": -75.9711,
+   "lat": 38.37295,
    "source": "USDA APHIS"
   },
   {
@@ -1125,8 +1125,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -75.99006,
-   "lat": 38.41741,
+   "lon": -76.01694,
+   "lat": 38.40994,
    "source": "USDA APHIS"
   },
   {
@@ -1135,8 +1135,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -75.97242,
-   "lat": 38.37817,
+   "lon": -76.07226,
+   "lat": 38.43379,
    "source": "USDA APHIS"
   },
   {
@@ -1145,8 +1145,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.0455,
-   "lat": 38.4355,
+   "lon": -76.05318,
+   "lat": 38.45296,
    "source": "USDA APHIS"
   },
   {
@@ -1155,8 +1155,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.06446,
-   "lat": 38.37979,
+   "lon": -75.96942,
+   "lat": 38.38501,
    "source": "USDA APHIS"
   },
   {
@@ -1165,8 +1165,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.00866,
-   "lat": 38.40139,
+   "lon": -76.0647,
+   "lat": 38.45242,
    "source": "USDA APHIS"
   },
   {
@@ -1175,8 +1175,8 @@
    "species": "Wood duck",
    "date": "2026-01-16",
    "strain": "EA H5",
-   "lon": -76.02486,
-   "lat": 38.39374,
+   "lon": -75.97614,
+   "lat": 38.41912,
    "source": "USDA APHIS"
   },
   {
@@ -1185,8 +1185,8 @@
    "species": "Northern shoveler",
    "date": "2026-01-06",
    "strain": "EA/AM H5N1",
-   "lon": -75.5868,
-   "lat": 39.05326,
+   "lon": -75.5802,
+   "lat": 39.12661,
    "source": "USDA APHIS"
   },
   {
@@ -1195,8 +1195,8 @@
    "species": "American black duck",
    "date": "2026-01-06",
    "strain": "EA/AM H5N1",
-   "lon": -75.51912,
-   "lat": 39.10924,
+   "lon": -75.54348,
+   "lat": 39.0745,
    "source": "USDA APHIS"
   },
   {
@@ -1205,8 +1205,8 @@
    "species": "Gadwall",
    "date": "2026-01-06",
    "strain": "EA/AM H5N1",
-   "lon": -75.5934,
-   "lat": 39.05317,
+   "lon": -75.5304,
+   "lat": 39.06532,
    "source": "USDA APHIS"
   },
   {
@@ -1215,8 +1215,8 @@
    "species": "Bald eagle",
    "date": "2025-12-23",
    "strain": "EA H5",
-   "lon": -76.29994,
-   "lat": 39.47901,
+   "lon": -76.3327,
+   "lat": 39.552,
    "source": "USDA APHIS"
   },
   {
@@ -1235,8 +1235,8 @@
    "species": "Black vulture",
    "date": "2025-12-16",
    "strain": "EA/AM H5N1",
-   "lon": -76.67656,
-   "lat": 38.96055,
+   "lon": -76.58104,
+   "lat": 38.94129,
    "source": "USDA APHIS"
   },
   {
@@ -1245,8 +1245,8 @@
    "species": "Black vulture",
    "date": "2025-12-16",
    "strain": "EA/AM H5N1",
-   "lon": -76.54248,
-   "lat": 38.56877,
+   "lon": -76.55148,
+   "lat": 38.56895,
    "source": "USDA APHIS"
   },
   {
@@ -1255,8 +1255,8 @@
    "species": "Black vulture",
    "date": "2025-12-16",
    "strain": "EA/AM H5N1",
-   "lon": -76.62724,
-   "lat": 38.94876,
+   "lon": -76.66156,
+   "lat": 38.93436,
    "source": "USDA APHIS"
   },
   {
@@ -1265,8 +1265,8 @@
    "species": "Black vulture",
    "date": "2025-12-16",
    "strain": "EA/AM H5N1",
-   "lon": -76.56076,
-   "lat": 38.9826,
+   "lon": -76.65436,
+   "lat": 39.00006,
    "source": "USDA APHIS"
   },
   {
@@ -1275,8 +1275,8 @@
    "species": "Snow goose",
    "date": "2025-12-15",
    "strain": "EA/AM H5N1",
-   "lon": -75.48216,
-   "lat": 39.12481,
+   "lon": -75.56724,
+   "lat": 39.10951,
    "source": "USDA APHIS"
   },
   {
@@ -1285,8 +1285,8 @@
    "species": "Canada goose",
    "date": "2025-11-21",
    "strain": "EA/AM H5N1",
-   "lon": -75.56208,
-   "lat": 39.08989,
+   "lon": -75.4878,
+   "lat": 39.12481,
    "source": "USDA APHIS"
   },
   {
@@ -1295,8 +1295,8 @@
    "species": "Green-winged teal",
    "date": "2025-11-18",
    "strain": "EA H5",
-   "lon": -75.50004,
-   "lat": 39.08719,
+   "lon": -75.51432,
+   "lat": 39.13867,
    "source": "USDA APHIS"
   },
   {
@@ -1305,8 +1305,8 @@
    "species": "Green-winged teal",
    "date": "2025-11-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.55836,
-   "lat": 39.10357,
+   "lon": -75.53988,
+   "lat": 39.11986,
    "source": "USDA APHIS"
   },
   {
@@ -1315,8 +1315,8 @@
    "species": "Peregrine falcon",
    "date": "2025-10-21",
    "strain": "EA/AM H5N1",
-   "lon": -75.48996,
-   "lat": 39.10078,
+   "lon": -75.51156,
+   "lat": 39.10762,
    "source": "USDA APHIS"
   },
   {
@@ -1325,8 +1325,8 @@
    "species": "Black vulture",
    "date": "2025-10-01",
    "strain": "EA/AM H5N1",
-   "lon": -77.85942,
-   "lat": 39.52112,
+   "lon": -77.88186,
+   "lat": 39.49781,
    "source": "USDA APHIS"
   },
   {
@@ -1335,8 +1335,8 @@
    "species": "Black vulture",
    "date": "2025-10-01",
    "strain": "EA/AM H5N1",
-   "lon": -77.9043,
-   "lat": 39.51896,
+   "lon": -77.88762,
+   "lat": 39.52337,
    "source": "USDA APHIS"
   },
   {
@@ -1345,8 +1345,8 @@
    "species": "Black vulture",
    "date": "2025-10-01",
    "strain": "EA/AM H5N1",
-   "lon": -77.87418,
-   "lat": 39.5231,
+   "lon": -77.85498,
+   "lat": 39.55334,
    "source": "USDA APHIS"
   },
   {
@@ -1355,8 +1355,8 @@
    "species": "Black vulture",
    "date": "2025-10-01",
    "strain": "EA/AM H5N1",
-   "lon": -77.83134,
-   "lat": 39.51428,
+   "lon": -77.8275,
+   "lat": 39.49322,
    "source": "USDA APHIS"
   },
   {
@@ -1365,8 +1365,8 @@
    "species": "Black vulture",
    "date": "2025-10-01",
    "strain": "EA/AM H5N1",
-   "lon": -77.89602,
-   "lat": 39.53651,
+   "lon": -77.84526,
+   "lat": 39.48521,
    "source": "USDA APHIS"
   },
   {
@@ -1375,8 +1375,8 @@
    "species": "Black vulture",
    "date": "2025-10-01",
    "strain": "EA/AM H5N1",
-   "lon": -77.82414,
-   "lat": 39.48998,
+   "lon": -77.8155,
+   "lat": 39.47702,
    "source": "USDA APHIS"
   },
   {
@@ -1385,8 +1385,8 @@
    "species": "Vulture (unidentified)",
    "date": "2025-09-16",
    "strain": "EA/AM H5N1",
-   "lon": -76.98626,
-   "lat": 38.51224,
+   "lon": -77.01206,
+   "lat": 38.46193,
    "source": "USDA APHIS"
   },
   {
@@ -1395,8 +1395,8 @@
    "species": "Vulture (unidentified)",
    "date": "2025-09-16",
    "strain": "EA/AM H5N1",
-   "lon": -76.93922,
-   "lat": 38.47363,
+   "lon": -76.98794,
+   "lat": 38.44438,
    "source": "USDA APHIS"
   },
   {
@@ -1405,18 +1405,8 @@
    "species": "Vulture (unidentified)",
    "date": "2025-09-12",
    "strain": "EA/AM H5N1",
-   "lon": -76.58128,
-   "lat": 38.94093,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "St. Mary's",
-   "species": "Turkey vulture",
-   "date": "2025-07-24",
-   "strain": "EA/AM H5N1",
-   "lon": -76.63588,
-   "lat": 38.25183,
+   "lon": -76.63744,
+   "lat": 38.99574,
    "source": "USDA APHIS"
   },
   {
@@ -1425,8 +1415,18 @@
    "species": "Black vulture",
    "date": "2025-07-24",
    "strain": "EA/AM H5N1",
-   "lon": -76.49136,
-   "lat": 38.50955,
+   "lon": -76.52304,
+   "lat": 38.50082,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "St. Mary's",
+   "species": "Turkey vulture",
+   "date": "2025-07-24",
+   "strain": "EA/AM H5N1",
+   "lon": -76.59196,
+   "lat": 38.29512,
    "source": "USDA APHIS"
   },
   {
@@ -1435,8 +1435,8 @@
    "species": "Great blue heron",
    "date": "2025-07-10",
    "strain": "EA/AM H5N1",
-   "lon": -75.98394,
-   "lat": 38.37853,
+   "lon": -75.96222,
+   "lat": 38.42956,
    "source": "USDA APHIS"
   },
   {
@@ -1455,8 +1455,8 @@
    "species": "Great horned owl",
    "date": "2025-07-03",
    "strain": "EA/AM H5N1",
-   "lon": -75.89478,
-   "lat": 37.29292,
+   "lon": -75.82158,
+   "lat": 37.33162,
    "source": "USDA APHIS"
   },
   {
@@ -1465,8 +1465,8 @@
    "species": "Peregrine falcon",
    "date": "2025-07-02",
    "strain": "EA/AM H5N1",
-   "lon": -75.88758,
-   "lat": 37.31038,
+   "lon": -75.85158,
+   "lat": 37.30867,
    "source": "USDA APHIS"
   },
   {
@@ -1475,8 +1475,8 @@
    "species": "Peregrine falcon",
    "date": "2025-07-02",
    "strain": "EA/AM H5N1",
-   "lon": -75.58914,
-   "lat": 37.70592,
+   "lon": -75.68958,
+   "lat": 37.7745,
    "source": "USDA APHIS"
   },
   {
@@ -1485,8 +1485,8 @@
    "species": "Turkey vulture",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.7017,
-   "lat": 37.76631,
+   "lon": -75.65946,
+   "lat": 37.77261,
    "source": "USDA APHIS"
   },
   {
@@ -1495,8 +1495,8 @@
    "species": "Turkey vulture",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.58542,
-   "lat": 37.70313,
+   "lon": -75.62658,
+   "lat": 37.76775,
    "source": "USDA APHIS"
   },
   {
@@ -1505,8 +1505,8 @@
    "species": "Turkey vulture",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.68466,
-   "lat": 37.76001,
+   "lon": -75.63306,
+   "lat": 37.75821,
    "source": "USDA APHIS"
   },
   {
@@ -1515,8 +1515,8 @@
    "species": "Snow goose",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.86082,
-   "lat": 37.32631,
+   "lon": -75.87006,
+   "lat": 37.3111,
    "source": "USDA APHIS"
   },
   {
@@ -1525,58 +1525,8 @@
    "species": "Red-tailed hawk",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.61254,
-   "lat": 37.74795,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Virginia",
-   "county": "Northampton",
-   "species": "Snow goose",
-   "date": "2025-06-18",
-   "strain": "EA/AM H5N1",
-   "lon": -75.87054,
-   "lat": 37.32055,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Virginia",
-   "county": "Northampton",
-   "species": "Double-crested cormorant",
-   "date": "2025-06-18",
-   "strain": "EA/AM H5N1",
-   "lon": -75.8409,
-   "lat": 37.34341,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Virginia",
-   "county": "Accomack",
-   "species": "American wigeon",
-   "date": "2025-06-18",
-   "strain": "EA H5N1 mixed",
-   "lon": -75.64818,
-   "lat": 37.77342,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Virginia",
-   "county": "Accomack",
-   "species": "Tundra swan",
-   "date": "2025-06-18",
-   "strain": "EA/AM H5N1",
-   "lon": -75.59766,
-   "lat": 37.75848,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Virginia",
-   "county": "Northampton",
-   "species": "Snow goose",
-   "date": "2025-06-18",
-   "strain": "EA/AM H5N1",
-   "lon": -75.86082,
-   "lat": 37.34584,
+   "lon": -75.60786,
+   "lat": 37.77243,
    "source": "USDA APHIS"
   },
   {
@@ -1585,8 +1535,8 @@
    "species": "Snow goose",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.6987,
-   "lat": 37.72185,
+   "lon": -75.64866,
+   "lat": 37.74219,
    "source": "USDA APHIS"
   },
   {
@@ -1595,8 +1545,8 @@
    "species": "Canada goose",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.59202,
-   "lat": 37.76406,
+   "lon": -75.58458,
+   "lat": 37.69377,
    "source": "USDA APHIS"
   },
   {
@@ -1605,8 +1555,68 @@
    "species": "Great blue heron",
    "date": "2025-06-18",
    "strain": "EA/AM H5N1",
-   "lon": -75.69786,
-   "lat": 37.7709,
+   "lon": -75.5985,
+   "lat": 37.76955,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Virginia",
+   "county": "Accomack",
+   "species": "Tundra swan",
+   "date": "2025-06-18",
+   "strain": "EA/AM H5N1",
+   "lon": -75.63198,
+   "lat": 37.71267,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Virginia",
+   "county": "Accomack",
+   "species": "American wigeon",
+   "date": "2025-06-18",
+   "strain": "EA H5N1 mixed",
+   "lon": -75.6807,
+   "lat": 37.74174,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Virginia",
+   "county": "Northampton",
+   "species": "Snow goose",
+   "date": "2025-06-18",
+   "strain": "EA/AM H5N1",
+   "lon": -75.84774,
+   "lat": 37.31173,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Virginia",
+   "county": "Northampton",
+   "species": "Snow goose",
+   "date": "2025-06-18",
+   "strain": "EA/AM H5N1",
+   "lon": -75.80166,
+   "lat": 37.30147,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Virginia",
+   "county": "Northampton",
+   "species": "Double-crested cormorant",
+   "date": "2025-06-18",
+   "strain": "EA/AM H5N1",
+   "lon": -75.87138,
+   "lat": 37.32154,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Cecil",
+   "species": "Bald eagle",
+   "date": "2025-06-17",
+   "strain": "EA/AM H5N1",
+   "lon": -75.9287,
+   "lat": 39.55664,
    "source": "USDA APHIS"
   },
   {
@@ -1615,18 +1625,8 @@
    "species": "Bald eagle",
    "date": "2025-06-17",
    "strain": "EA/AM H5N1",
-   "lon": -76.0748,
-   "lat": 39.09703,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Cecil",
-   "species": "Bald eagle",
-   "date": "2025-06-17",
-   "strain": "EA/AM H5N1",
-   "lon": -76.00526,
-   "lat": 39.51929,
+   "lon": -76.0976,
+   "lat": 39.07084,
    "source": "USDA APHIS"
   },
   {
@@ -1635,8 +1635,8 @@
    "species": "Bald eagle",
    "date": "2025-06-16",
    "strain": "EA/AM H5N1",
-   "lon": -75.79818,
-   "lat": 37.32397,
+   "lon": -75.83022,
+   "lat": 37.30822,
    "source": "USDA APHIS"
   },
   {
@@ -1645,8 +1645,8 @@
    "species": "Canada goose",
    "date": "2025-06-13",
    "strain": "EA/AM H5N1",
-   "lon": -75.95234,
-   "lat": 39.58508,
+   "lon": -75.94082,
+   "lat": 39.55817,
    "source": "USDA APHIS"
   },
   {
@@ -1655,8 +1655,8 @@
    "species": "Snow goose",
    "date": "2025-06-03",
    "strain": "EA H5",
-   "lon": -75.3862,
-   "lat": 38.68302,
+   "lon": -75.41596,
+   "lat": 38.74422,
    "source": "USDA APHIS"
   },
   {
@@ -1665,8 +1665,8 @@
    "species": "Snow goose",
    "date": "2025-06-03",
    "strain": "EA H5",
-   "lon": -75.43348,
-   "lat": 38.70354,
+   "lon": -75.41128,
+   "lat": 38.68689,
    "source": "USDA APHIS"
   },
   {
@@ -1675,8 +1675,8 @@
    "species": "Snow goose",
    "date": "2025-06-03",
    "strain": "EA H5",
-   "lon": -75.41104,
-   "lat": 38.70894,
+   "lon": -75.42292,
+   "lat": 38.71731,
    "source": "USDA APHIS"
   },
   {
@@ -1715,48 +1715,8 @@
    "species": "Mute swan",
    "date": "2025-03-07",
    "strain": "EA/AM H5N1",
-   "lon": -75.63124,
-   "lat": 39.57398,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Dorchester",
-   "species": "Mallard",
-   "date": "2025-02-21",
-   "strain": "EA/AM H5N1",
-   "lon": -75.99426,
-   "lat": 38.43811,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Dorchester",
-   "species": "Mallard",
-   "date": "2025-02-21",
-   "strain": "EA/AM H5N1",
-   "lon": -76.0191,
-   "lat": 38.45179,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Dorchester",
-   "species": "Mallard",
-   "date": "2025-02-21",
-   "strain": "EA/AM H5N1",
-   "lon": -76.05606,
-   "lat": 38.37448,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Dorchester",
-   "species": "Mallard",
-   "date": "2025-02-21",
-   "strain": "EA H5",
-   "lon": -76.04466,
-   "lat": 38.38537,
+   "lon": -75.60148,
+   "lat": 39.59693,
    "source": "USDA APHIS"
   },
   {
@@ -1765,8 +1725,8 @@
    "species": "Mallard",
    "date": "2025-02-21",
    "strain": "EA H5N1",
-   "lon": -76.06638,
-   "lat": 38.43379,
+   "lon": -76.05594,
+   "lat": 38.42695,
    "source": "USDA APHIS"
   },
   {
@@ -1775,8 +1735,8 @@
    "species": "Gadwall",
    "date": "2025-02-21",
    "strain": "EA/AM H5N1",
-   "lon": -76.04394,
-   "lat": 38.38519,
+   "lon": -75.97134,
+   "lat": 38.42164,
    "source": "USDA APHIS"
   },
   {
@@ -1785,8 +1745,8 @@
    "species": "Mallard",
    "date": "2025-02-21",
    "strain": "EA H5N1",
-   "lon": -75.96798,
-   "lat": 38.38285,
+   "lon": -76.00314,
+   "lat": 38.44477,
    "source": "USDA APHIS"
   },
   {
@@ -1794,169 +1754,179 @@
    "county": "Dorchester",
    "species": "Mallard",
    "date": "2025-02-21",
-   "strain": "EA H5N1",
-   "lon": -76.02234,
-   "lat": 38.44459,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Dorchester",
-   "species": "Mallard",
-   "date": "2025-02-21",
-   "strain": "EA H5N1",
-   "lon": -75.9723,
-   "lat": 38.43388,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Somerset",
-   "species": "American black duck",
-   "date": "2025-02-21",
-   "strain": "EA/AM H5N1",
-   "lon": -75.75244,
-   "lat": 38.10222,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Somerset",
-   "species": "Mallard",
-   "date": "2025-02-21",
-   "strain": "EA/AM H5N1",
-   "lon": -75.79408,
-   "lat": 38.12391,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA/AM H5N1",
-   "lon": -76.18404,
-   "lat": 38.71539,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA H5N1",
-   "lon": -76.11444,
-   "lat": 38.73969,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA/AM H5N1",
-   "lon": -76.194,
-   "lat": 38.781,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA/AM H5N1",
-   "lon": -76.19196,
-   "lat": 38.75364,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA/AM H5N1",
-   "lon": -76.10796,
-   "lat": 38.78721,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA H5N1",
-   "lon": -76.101,
-   "lat": 38.79027,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA H5N1",
-   "lon": -76.20336,
-   "lat": 38.71449,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA H5N1",
-   "lon": -76.17156,
-   "lat": 38.78784,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Talbot",
-   "species": "American black duck",
-   "date": "2025-01-30",
-   "strain": "EA H5N1",
-   "lon": -76.17816,
-   "lat": 38.718,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Mallard",
-   "date": "2025-01-30",
-   "strain": "EA H5N1",
-   "lon": -75.57132,
-   "lat": 39.12958,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2025-01-27",
-   "strain": "EA H5N1",
-   "lon": -75.52644,
-   "lat": 39.115,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2025-01-27",
-   "strain": "EA H5N1",
-   "lon": -75.58236,
-   "lat": 39.05893,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2025-01-27",
    "strain": "EA H5",
-   "lon": -75.55284,
-   "lat": 39.05371,
+   "lon": -76.0725,
+   "lat": 38.37448,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Dorchester",
+   "species": "Mallard",
+   "date": "2025-02-21",
+   "strain": "EA/AM H5N1",
+   "lon": -76.05846,
+   "lat": 38.38132,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Dorchester",
+   "species": "Mallard",
+   "date": "2025-02-21",
+   "strain": "EA H5N1",
+   "lon": -76.02258,
+   "lat": 38.41318,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Dorchester",
+   "species": "Mallard",
+   "date": "2025-02-21",
+   "strain": "EA/AM H5N1",
+   "lon": -75.99414,
+   "lat": 38.42029,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Dorchester",
+   "species": "Mallard",
+   "date": "2025-02-21",
+   "strain": "EA/AM H5N1",
+   "lon": -75.96882,
+   "lat": 38.38969,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Dorchester",
+   "species": "Mallard",
+   "date": "2025-02-21",
+   "strain": "EA H5N1",
+   "lon": -76.05174,
+   "lat": 38.40616,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Somerset",
+   "species": "Mallard",
+   "date": "2025-02-21",
+   "strain": "EA/AM H5N1",
+   "lon": -75.8074,
+   "lat": 38.12211,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Somerset",
+   "species": "American black duck",
+   "date": "2025-02-21",
+   "strain": "EA/AM H5N1",
+   "lon": -75.76552,
+   "lat": 38.10348,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA H5N1",
+   "lon": -75.55008,
+   "lat": 39.13273,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA/AM H5N1",
+   "lon": -76.10184,
+   "lat": 38.78541,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA H5N1",
+   "lon": -76.0938,
+   "lat": 38.77938,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA/AM H5N1",
+   "lon": -76.18764,
+   "lat": 38.77173,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA/AM H5N1",
+   "lon": -76.0908,
+   "lat": 38.73078,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA/AM H5N1",
+   "lon": -76.19172,
+   "lat": 38.763,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA H5N1",
+   "lon": -76.1172,
+   "lat": 38.73168,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA H5N1",
+   "lon": -76.18944,
+   "lat": 38.76516,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "Mallard",
+   "date": "2025-01-30",
+   "strain": "EA H5N1",
+   "lon": -76.10304,
+   "lat": 38.79036,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Talbot",
+   "species": "American black duck",
+   "date": "2025-01-30",
+   "strain": "EA H5N1",
+   "lon": -76.13328,
+   "lat": 38.75517,
    "source": "USDA APHIS"
   },
   {
@@ -1965,8 +1935,8 @@
    "species": "Green-winged teal",
    "date": "2025-01-27",
    "strain": "EA H5N1",
-   "lon": -75.5214,
-   "lat": 39.10087,
+   "lon": -75.58632,
+   "lat": 39.06307,
    "source": "USDA APHIS"
   },
   {
@@ -1975,18 +1945,8 @@
    "species": "Green-winged teal",
    "date": "2025-01-27",
    "strain": "EA H5N1",
-   "lon": -75.49812,
-   "lat": 39.10438,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Green-winged teal",
-   "date": "2025-01-27",
-   "strain": "EA H5N1",
-   "lon": -75.59136,
-   "lat": 39.088,
+   "lon": -75.52152,
+   "lat": 39.11545,
    "source": "USDA APHIS"
   },
   {
@@ -1995,8 +1955,48 @@
    "species": "Northern shoveler",
    "date": "2025-01-27",
    "strain": "EA/AM H5N1",
-   "lon": -75.53592,
-   "lat": 39.10654,
+   "lon": -75.4794,
+   "lat": 39.06919,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Green-winged teal",
+   "date": "2025-01-27",
+   "strain": "EA H5N1",
+   "lon": -75.49932,
+   "lat": 39.13174,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Green-winged teal",
+   "date": "2025-01-27",
+   "strain": "EA H5N1",
+   "lon": -75.49416,
+   "lat": 39.13165,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Green-winged teal",
+   "date": "2025-01-27",
+   "strain": "EA H5",
+   "lon": -75.58092,
+   "lat": 39.09205,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Green-winged teal",
+   "date": "2025-01-27",
+   "strain": "EA H5N1",
+   "lon": -75.59256,
+   "lat": 39.11302,
    "source": "USDA APHIS"
   },
   {
@@ -2005,8 +2005,8 @@
    "species": "Bald eagle",
    "date": "2024-11-27",
    "strain": "EA H5N1",
-   "lon": -76.10384,
-   "lat": 39.01855,
+   "lon": -76.08392,
+   "lat": 39.09505,
    "source": "USDA APHIS"
   },
   {
@@ -2015,8 +2015,8 @@
    "species": "Bald eagle",
    "date": "2024-11-27",
    "strain": "EA H5N1",
-   "lon": -75.5262,
-   "lat": 39.06514,
+   "lon": -75.52236,
+   "lat": 39.13678,
    "source": "USDA APHIS"
   },
   {
@@ -2025,8 +2025,8 @@
    "species": "Mallard",
    "date": "2024-09-06",
    "strain": "EA H5",
-   "lon": -75.96102,
-   "lat": 38.40481,
+   "lon": -75.98982,
+   "lat": 38.3815,
    "source": "USDA APHIS"
   },
   {
@@ -2035,8 +2035,8 @@
    "species": "Mallard",
    "date": "2024-09-06",
    "strain": "EA H5N1",
-   "lon": -76.00434,
-   "lat": 38.4094,
+   "lon": -75.97674,
+   "lat": 38.44054,
    "source": "USDA APHIS"
   },
   {
@@ -2045,8 +2045,8 @@
    "species": "Mallard",
    "date": "2024-09-06",
    "strain": "EA H5N1",
-   "lon": -76.00314,
-   "lat": 38.43946,
+   "lon": -76.04934,
+   "lat": 38.43541,
    "source": "USDA APHIS"
   },
   {
@@ -2055,8 +2055,8 @@
    "species": "Mallard",
    "date": "2024-09-06",
    "strain": "EA/AM H5N1",
-   "lon": -75.96666,
-   "lat": 38.39302,
+   "lon": -76.00554,
+   "lat": 38.40139,
    "source": "USDA APHIS"
   },
   {
@@ -2065,8 +2065,8 @@
    "species": "Mallard",
    "date": "2024-09-06",
    "strain": "EA H5N1",
-   "lon": -76.04886,
-   "lat": 38.37466,
+   "lon": -76.03326,
+   "lat": 38.37988,
    "source": "USDA APHIS"
   },
   {
@@ -2075,8 +2075,8 @@
    "species": "Green-winged teal",
    "date": "2024-08-28",
    "strain": "EA H5N1",
-   "lon": -76.01478,
-   "lat": 38.38636,
+   "lon": -75.95922,
+   "lat": 38.42047,
    "source": "USDA APHIS"
   },
   {
@@ -2085,8 +2085,8 @@
    "species": "Green-winged teal",
    "date": "2024-08-28",
    "strain": "EA/AM H5N1",
-   "lon": -76.03494,
-   "lat": 38.40526,
+   "lon": -76.0665,
+   "lat": 38.43469,
    "source": "USDA APHIS"
   },
   {
@@ -2095,8 +2095,8 @@
    "species": "Green-winged teal",
    "date": "2024-08-28",
    "strain": "EA H5N1",
-   "lon": -76.0107,
-   "lat": 38.40643,
+   "lon": -75.9963,
+   "lat": 38.43298,
    "source": "USDA APHIS"
   },
   {
@@ -2105,8 +2105,8 @@
    "species": "Green-winged teal",
    "date": "2024-08-28",
    "strain": "EA/AM H5N1",
-   "lon": -75.98274,
-   "lat": 38.4157,
+   "lon": -75.98502,
+   "lat": 38.3707,
    "source": "USDA APHIS"
   },
   {
@@ -2115,8 +2115,8 @@
    "species": "Green-winged teal",
    "date": "2024-08-28",
    "strain": "EA H5N1",
-   "lon": -76.03434,
-   "lat": 38.39077,
+   "lon": -75.97974,
+   "lat": 38.42137,
    "source": "USDA APHIS"
   },
   {
@@ -2125,8 +2125,8 @@
    "species": "Bald eagle",
    "date": "2024-06-13",
    "strain": "EA/AM H5N1",
-   "lon": -76.29766,
-   "lat": 39.50259,
+   "lon": -76.25494,
+   "lat": 39.47802,
    "source": "USDA APHIS"
   },
   {
@@ -2135,8 +2135,8 @@
    "species": "Bald eagle",
    "date": "2024-05-31",
    "strain": "EA/AM H5N1",
-   "lon": -75.55624,
-   "lat": 38.43556,
+   "lon": -75.60016,
+   "lat": 38.42953,
    "source": "USDA APHIS"
   },
   {
@@ -2145,8 +2145,8 @@
    "species": "Bald eagle",
    "date": "2024-05-31",
    "strain": "EA H5N1",
-   "lon": -75.6634,
-   "lat": 38.35258,
+   "lon": -75.55,
+   "lat": 38.41738,
    "source": "USDA APHIS"
   },
   {
@@ -2155,8 +2155,8 @@
    "species": "Double-crested cormorant",
    "date": "2024-04-09",
    "strain": "EA H5N1",
-   "lon": -76.14276,
-   "lat": 38.73591,
+   "lon": -76.09068,
+   "lat": 38.75922,
    "source": "USDA APHIS"
   },
   {
@@ -2165,8 +2165,18 @@
    "species": "Northern shoveler",
    "date": "2024-03-04",
    "strain": "EA H5N1",
-   "lon": -75.56616,
-   "lat": 39.06784,
+   "lon": -75.52176,
+   "lat": 39.05632,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Bald eagle",
+   "date": "2024-02-29",
+   "strain": "EA H5N1",
+   "lon": -75.52944,
+   "lat": 39.11572,
    "source": "USDA APHIS"
   },
   {
@@ -2175,18 +2185,8 @@
    "species": "Bald eagle",
    "date": "2024-02-29",
    "strain": "EA H5N1",
-   "lon": -75.32666,
-   "lat": 38.23338,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Bald eagle",
-   "date": "2024-02-29",
-   "strain": "EA H5N1",
-   "lon": -75.56328,
-   "lat": 39.12022,
+   "lon": -75.38822,
+   "lat": 38.25255,
    "source": "USDA APHIS"
   },
   {
@@ -2195,8 +2195,8 @@
    "species": "Bald eagle",
    "date": "2024-01-05",
    "strain": "EA H5N1",
-   "lon": -76.54,
-   "lat": 38.24994,
+   "lon": -76.57096,
+   "lat": 38.23869,
    "source": "USDA APHIS"
   },
   {
@@ -2205,8 +2205,8 @@
    "species": "Bald eagle",
    "date": "2024-01-05",
    "strain": "EA H5N1",
-   "lon": -75.58324,
-   "lat": 39.54788,
+   "lon": -75.649,
+   "lat": 39.60224,
    "source": "USDA APHIS"
   },
   {
@@ -2215,8 +2215,8 @@
    "species": "Bald eagle",
    "date": "2024-01-05",
    "strain": "EA H5N1",
-   "lon": -75.6112,
-   "lat": 39.58028,
+   "lon": -75.62884,
+   "lat": 39.59342,
    "source": "USDA APHIS"
   },
   {
@@ -2225,8 +2225,8 @@
    "species": "Green-winged teal",
    "date": "2023-12-04",
    "strain": "EA H5N1",
-   "lon": -75.54708,
-   "lat": 39.1168,
+   "lon": -75.56196,
+   "lat": 39.11932,
    "source": "USDA APHIS"
   },
   {
@@ -2235,8 +2235,38 @@
    "species": "Bald eagle",
    "date": "2023-12-02",
    "strain": "EA/AM H5N1",
-   "lon": -76.60096,
-   "lat": 39.42058,
+   "lon": -76.63432,
+   "lat": 39.43741,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Charles",
+   "species": "Canada goose",
+   "date": "2023-11-20",
+   "strain": "EA/AM H5N1",
+   "lon": -76.93262,
+   "lat": 38.47939,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Charles",
+   "species": "Canada goose",
+   "date": "2023-11-20",
+   "strain": "EA/AM H5N1",
+   "lon": -77.00414,
+   "lat": 38.47102,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Maryland",
+   "county": "Charles",
+   "species": "Canada goose",
+   "date": "2023-11-20",
+   "strain": "EA/AM H5N1",
+   "lon": -76.9349,
+   "lat": 38.51152,
    "source": "USDA APHIS"
   },
   {
@@ -2246,7 +2276,7 @@
    "date": "2023-11-20",
    "strain": "EA/AM H5N1",
    "lon": -76.97174,
-   "lat": 38.46463,
+   "lat": 38.50252,
    "source": "USDA APHIS"
   },
   {
@@ -2255,8 +2285,8 @@
    "species": "Canada goose",
    "date": "2023-11-20",
    "strain": "EA/AM H5N1",
-   "lon": -77.0297,
-   "lat": 38.455,
+   "lon": -76.92674,
+   "lat": 38.52142,
    "source": "USDA APHIS"
   },
   {
@@ -2265,38 +2295,8 @@
    "species": "Canada goose",
    "date": "2023-11-20",
    "strain": "EA/AM H5N1",
-   "lon": -76.94018,
-   "lat": 38.44303,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Charles",
-   "species": "Canada goose",
-   "date": "2023-11-20",
-   "strain": "EA/AM H5N1",
-   "lon": -77.0225,
-   "lat": 38.47462,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Charles",
-   "species": "Canada goose",
-   "date": "2023-11-20",
-   "strain": "EA/AM H5N1",
-   "lon": -76.96562,
-   "lat": 38.5036,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Maryland",
-   "county": "Charles",
-   "species": "Canada goose",
-   "date": "2023-11-20",
-   "strain": "EA/AM H5N1",
-   "lon": -77.02802,
-   "lat": 38.50783,
+   "lon": -76.9553,
+   "lat": 38.48641,
    "source": "USDA APHIS"
   },
   {
@@ -2305,8 +2305,8 @@
    "species": "Green-winged teal",
    "date": "2023-11-08",
    "strain": "EA H5N1",
-   "lon": -75.49764,
-   "lat": 39.08665,
+   "lon": -75.546,
+   "lat": 39.08467,
    "source": "USDA APHIS"
   },
   {
@@ -2315,8 +2315,8 @@
    "species": "Green-winged teal",
    "date": "2023-11-08",
    "strain": "EA H5N1",
-   "lon": -75.57468,
-   "lat": 39.115,
+   "lon": -75.5808,
+   "lat": 39.11905,
    "source": "USDA APHIS"
   },
   {
@@ -2325,8 +2325,8 @@
    "species": "Bald eagle",
    "date": "2023-06-27",
    "strain": "EA H5N1",
-   "lon": -75.98034,
-   "lat": 38.4013,
+   "lon": -76.06974,
+   "lat": 38.36764,
    "source": "USDA APHIS"
   },
   {
@@ -2335,8 +2335,8 @@
    "species": "Bald eagle",
    "date": "2023-06-27",
    "strain": "EA H5N1",
-   "lon": -75.96714,
-   "lat": 38.43721,
+   "lon": -75.97518,
+   "lat": 38.41363,
    "source": "USDA APHIS"
   },
   {
@@ -2345,8 +2345,8 @@
    "species": "Brown pelican",
    "date": "2023-05-26",
    "strain": "EA H5N1",
-   "lon": -76.62496,
-   "lat": 38.25795,
+   "lon": -76.62328,
+   "lat": 38.26884,
    "source": "USDA APHIS"
   },
   {
@@ -2355,8 +2355,8 @@
    "species": "Bald eagle",
    "date": "2023-05-03",
    "strain": "EA H5N1",
-   "lon": -75.98814,
-   "lat": 38.43325,
+   "lon": -76.07238,
+   "lat": 38.40067,
    "source": "USDA APHIS"
   },
   {
@@ -2365,8 +2365,8 @@
    "species": "Bald eagle",
    "date": "2023-04-13",
    "strain": "EA H5N1",
-   "lon": -76.88576,
-   "lat": 38.86732,
+   "lon": -76.89932,
+   "lat": 38.81449,
    "source": "USDA APHIS"
   },
   {
@@ -2375,8 +2375,8 @@
    "species": "Bald eagle",
    "date": "2023-04-13",
    "strain": "EA H5N1",
-   "lon": -76.01852,
-   "lat": 39.01396,
+   "lon": -76.10828,
+   "lat": 39.01162,
    "source": "USDA APHIS"
   },
   {
@@ -2385,8 +2385,8 @@
    "species": "Black vulture",
    "date": "2023-03-31",
    "strain": "EA/AM H5N1",
-   "lon": -76.28854,
-   "lat": 39.48729,
+   "lon": -76.3483,
+   "lat": 39.50088,
    "source": "USDA APHIS"
   },
   {
@@ -2395,8 +2395,8 @@
    "species": "Bald eagle",
    "date": "2023-03-24",
    "strain": "EA/AM H5N1",
-   "lon": -75.86646,
-   "lat": 37.30372,
+   "lon": -75.87162,
+   "lat": 37.29985,
    "source": "USDA APHIS"
   },
   {
@@ -2405,8 +2405,8 @@
    "species": "Peregrine falcon",
    "date": "2023-03-08",
    "strain": "EA/AM H5N1",
-   "lon": -75.66006,
-   "lat": 37.78152,
+   "lon": -75.69126,
+   "lat": 37.77639,
    "source": "USDA APHIS"
   },
   {
@@ -2415,8 +2415,8 @@
    "species": "Bald eagle",
    "date": "2023-02-27",
    "strain": "EA/AM H5N1",
-   "lon": -77.0631,
-   "lat": 39.56998,
+   "lon": -77.07942,
+   "lat": 39.51697,
    "source": "USDA APHIS"
   },
   {
@@ -2425,8 +2425,8 @@
    "species": "Mallard",
    "date": "2023-01-31",
    "strain": "EA H5",
-   "lon": -75.9627,
-   "lat": 38.38249,
+   "lon": -76.07118,
+   "lat": 38.3698,
    "source": "USDA APHIS"
   },
   {
@@ -2435,8 +2435,8 @@
    "species": "American black duck",
    "date": "2023-01-31",
    "strain": "EA/AM H5N1",
-   "lon": -76.00242,
-   "lat": 38.3734,
+   "lon": -75.96702,
+   "lat": 38.43154,
    "source": "USDA APHIS"
   },
   {
@@ -2445,8 +2445,8 @@
    "species": "American black duck",
    "date": "2023-01-31",
    "strain": "EA H5N1",
-   "lon": -76.0005,
-   "lat": 38.42263,
+   "lon": -75.97326,
+   "lat": 38.37277,
    "source": "USDA APHIS"
   },
   {
@@ -2455,8 +2455,8 @@
    "species": "Mallard",
    "date": "2023-01-31",
    "strain": "EA H5N1",
-   "lon": -76.0581,
-   "lat": 38.37619,
+   "lon": -75.98826,
+   "lat": 38.36944,
    "source": "USDA APHIS"
   },
   {
@@ -2465,8 +2465,8 @@
    "species": "Mallard",
    "date": "2023-01-31",
    "strain": "EA H5N1",
-   "lon": -76.01094,
-   "lat": 38.4229,
+   "lon": -76.04946,
+   "lat": 38.43388,
    "source": "USDA APHIS"
   },
   {
@@ -2475,8 +2475,8 @@
    "species": "Mallard",
    "date": "2023-01-31",
    "strain": "EA H5N1",
-   "lon": -76.00362,
-   "lat": 38.37286,
+   "lon": -75.98574,
+   "lat": 38.44828,
    "source": "USDA APHIS"
   },
   {
@@ -2485,8 +2485,8 @@
    "species": "Snow goose",
    "date": "2023-01-19",
    "strain": "EA/AM H5N1",
-   "lon": -75.50448,
-   "lat": 39.06298,
+   "lon": -75.52476,
+   "lat": 39.1213,
    "source": "USDA APHIS"
   },
   {
@@ -2495,7 +2495,7 @@
    "species": "Canada goose",
    "date": "2023-01-18",
    "strain": "EA/AM H5N1",
-   "lon": -77.0069,
+   "lon": -76.92578,
    "lat": 38.49703,
    "source": "USDA APHIS"
   },
@@ -2505,8 +2505,8 @@
    "species": "Canada goose",
    "date": "2023-01-18",
    "strain": "EA H5N1",
-   "lon": -76.93778,
-   "lat": 38.46058,
+   "lon": -76.97318,
+   "lat": 38.48335,
    "source": "USDA APHIS"
   },
   {
@@ -2515,8 +2515,8 @@
    "species": "Mallard",
    "date": "2022-12-05",
    "strain": "EA H5",
-   "lon": -76.04958,
-   "lat": 38.39239,
+   "lon": -75.96246,
+   "lat": 38.41075,
    "source": "USDA APHIS"
   },
   {
@@ -2525,8 +2525,8 @@
    "species": "Black vulture",
    "date": "2022-10-31",
    "strain": "EA/AM H5N1",
-   "lon": -76.66192,
-   "lat": 38.9673,
+   "lon": -76.56724,
+   "lat": 38.9682,
    "source": "USDA APHIS"
   },
   {
@@ -2535,8 +2535,8 @@
    "species": "Swan (unidentified)",
    "date": "2022-09-30",
    "strain": "EA/AM H5N1",
-   "lon": -75.49068,
-   "lat": 39.09061,
+   "lon": -75.48804,
+   "lat": 39.1258,
    "source": "USDA APHIS"
   },
   {
@@ -2545,8 +2545,8 @@
    "species": "Black vulture",
    "date": "2022-08-18",
    "strain": "EA/AM H5N1",
-   "lon": -76.36078,
-   "lat": 39.52968,
+   "lon": -76.29094,
+   "lat": 39.47244,
    "source": "USDA APHIS"
   },
   {
@@ -2555,8 +2555,8 @@
    "species": "Black vulture",
    "date": "2022-05-27",
    "strain": "EA/AM H5N1",
-   "lon": -76.98072,
-   "lat": 39.26977,
+   "lon": -76.908,
+   "lat": 39.24592,
    "source": "USDA APHIS"
   },
   {
@@ -2565,8 +2565,8 @@
    "species": "Black vulture",
    "date": "2022-05-27",
    "strain": "EA/AM H5N1",
-   "lon": -76.9398,
-   "lat": 39.20272,
+   "lon": -76.98108,
+   "lat": 39.20128,
    "source": "USDA APHIS"
   },
   {
@@ -2585,8 +2585,8 @@
    "species": "Black vulture",
    "date": "2022-05-02",
    "strain": "EA/AM H5N1",
-   "lon": -76.35802,
-   "lat": 39.47334,
+   "lon": -76.36366,
+   "lat": 39.47352,
    "source": "USDA APHIS"
   },
   {
@@ -2595,8 +2595,8 @@
    "species": "Black vulture",
    "date": "2022-04-26",
    "strain": "EA/AM H5N1",
-   "lon": -76.29298,
-   "lat": 39.53787,
+   "lon": -76.28422,
+   "lat": 39.47694,
    "source": "USDA APHIS"
   },
   {
@@ -2605,58 +2605,8 @@
    "species": "Canada goose",
    "date": "2022-02-17",
    "strain": "EA H5N1",
-   "lon": -75.49944,
-   "lat": 39.09034,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Northern shoveler",
-   "date": "2022-02-16",
-   "strain": "EA H5N1",
-   "lon": -75.59292,
-   "lat": 39.12616,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "American black duck",
-   "date": "2022-02-16",
-   "strain": "EA H5",
-   "lon": -75.58872,
-   "lat": 39.06289,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Gadwall",
-   "date": "2022-02-16",
-   "strain": "EA H5",
-   "lon": -75.49512,
-   "lat": 39.06217,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Northern shoveler",
-   "date": "2022-02-16",
-   "strain": "EA H5",
-   "lon": -75.55116,
-   "lat": 39.13327,
-   "source": "USDA APHIS"
-  },
-  {
-   "state": "Delaware",
-   "county": "Kent",
-   "species": "Northern shoveler",
-   "date": "2022-02-16",
-   "strain": "EA H5",
-   "lon": -75.52644,
-   "lat": 39.06505,
+   "lon": -75.56124,
+   "lat": 39.10861,
    "source": "USDA APHIS"
   },
   {
@@ -2665,8 +2615,58 @@
    "species": "Red-shouldered hawk",
    "date": "2022-02-16",
    "strain": "EA H5N1",
-   "lon": -75.52308,
-   "lat": 39.06748,
+   "lon": -75.50376,
+   "lat": 39.06001,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "American black duck",
+   "date": "2022-02-16",
+   "strain": "EA H5",
+   "lon": -75.56688,
+   "lat": 39.06613,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Northern shoveler",
+   "date": "2022-02-16",
+   "strain": "EA H5N1",
+   "lon": -75.48324,
+   "lat": 39.06181,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Gadwall",
+   "date": "2022-02-16",
+   "strain": "EA H5",
+   "lon": -75.48984,
+   "lat": 39.1078,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Northern shoveler",
+   "date": "2022-02-16",
+   "strain": "EA H5",
+   "lon": -75.54588,
+   "lat": 39.11068,
+   "source": "USDA APHIS"
+  },
+  {
+   "state": "Delaware",
+   "county": "Kent",
+   "species": "Northern shoveler",
+   "date": "2022-02-16",
+   "strain": "EA H5",
+   "lon": -75.56556,
+   "lat": 39.13075,
    "source": "USDA APHIS"
   },
   {
@@ -2675,8 +2675,8 @@
    "species": "American wigeon",
    "date": "2022-02-09",
    "strain": "EA H5N1",
-   "lon": -75.48156,
-   "lat": 39.13894,
+   "lon": -75.56892,
+   "lat": 39.106,
    "source": "USDA APHIS"
   },
   {
@@ -2685,8 +2685,8 @@
    "species": "Northern shoveler",
    "date": "2022-02-09",
    "strain": "EA H5",
-   "lon": -75.56256,
-   "lat": 39.10582,
+   "lon": -75.54324,
+   "lat": 39.06685,
    "source": "USDA APHIS"
   },
   {
@@ -2695,8 +2695,8 @@
    "species": "Northern shoveler",
    "date": "2022-02-09",
    "strain": "EA H5",
-   "lon": -75.48288,
-   "lat": 39.05551,
+   "lon": -75.54168,
+   "lat": 39.11131,
    "source": "USDA APHIS"
   },
   {
@@ -2705,8 +2705,8 @@
    "species": "Lesser scaup",
    "date": "2022-02-02",
    "strain": "EA H5N1",
-   "lon": -76.0838,
-   "lat": 39.17597,
+   "lon": -76.10372,
+   "lat": 39.19145,
    "source": "USDA APHIS"
   }
  ],
