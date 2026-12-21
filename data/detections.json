@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-21T01:09:23+00:00",
+ "updated": "2026-12-21T20:13:07+00:00",
  "wild": [],
  "notices": [
+  {
+   "title": "DNREC Announces First Fall 2026 Avian Influenza Cases Detected in Delaware Migratory Waterfowl",
+   "url": "https://news.delaware.gov/2026/11/20/dnrec-announces-first-fall-2026-avian-influenza-cases-detected-in-delaware-migratory-waterfowl/",
+   "date": "2026-11-20",
+   "source": "Delaware Department of Agriculture",
+   "kind": "wild",
+   "status": null,
+   "county": "Kent",
+   "state": "Delaware",
+   "method": "rules"
+  },
+  {
+   "title": "Delaware announces presumptive positive avian influenza case in Sussex County commercial flock",
+   "url": "https://news.delaware.gov/2026/11/20/delaware-announces-presumptive-positive-avian-influenza-case-in-sussex-county-commercial-flock/",
+   "date": "2026-11-20",
+   "source": "Delaware Department of Agriculture",
+   "kind": "commercial",
+   "status": "preliminary",
+   "county": "Sussex",
+   "state": "Delaware",
+   "method": "rules"
+  },
+  {
+   "title": "Delaware Department of Agriculture reminds residents of poultry safety tips as avian influenza season arrives",
+   "url": "https://news.delaware.gov/2026/11/13/delaware-department-of-agriculture-reminds-residents-of-poultry-safety-tips-as-avian-influenza-season-arrives/",
+   "date": "2026-11-13",
+   "source": "Delaware Department of Agriculture",
+   "kind": "general",
+   "status": null,
+   "county": null,
+   "state": "Delaware",
+   "method": "rules"
+  },
   {
    "title": "Preliminary Testing Confirms Highly Pathogenic Avian Influenza in Worcester County",
    "url": "https://mda.maryland.gov/news/press-releases/preliminary-testing-confirms-highly-pathogenic-avian-influenza-worcester-county",
@@ -15,6 +48,20 @@
   }
  ],
  "commercial": [
+  {
+   "id": "auto-085a8f12",
+   "state": "Delaware",
+   "county": "Sussex",
+   "date": "2026-11-20",
+   "flock": "Commercial flock",
+   "birds": null,
+   "status": "preliminary",
+   "status_text": "",
+   "source": "Delaware Department of Agriculture",
+   "url": "https://news.delaware.gov/2026/11/20/delaware-announces-presumptive-positive-avian-influenza-case-in-sussex-county-commercial-flock/",
+   "auto": true,
+   "method": "rules"
+  },
   {
    "id": "auto-c21f7982",
    "state": "Maryland",
@@ -31,9 +78,39 @@
   }
  ],
  "problems": [
-  "DDA: <urlopen error timed out>",
   "VDACS: no VDACS list page reachable",
-  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDykmkqsg6bEFNkKXS2E\"}); used keyword rules"
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvb9YG6gZBL6YreXKh\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvbXMpd8Upi8m6eQK6\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvbsC1TiPBGzC1sGWs\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvcCHH9eW7XfLSjHfH\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvcZNR6PPrFVdH8X7t\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvcuTVqfrwNiciT2fK\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvdEYGneB3UGRLvWnK\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvdae5rXjNYGsZe6HE\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvdxDN61q18emz4g8U\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUveKXwJ3mZy1qgwREG\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvefcQYHFJC89RQRM2\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvfCsEwLToKHUYGyey\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvfaSfapMCW2PMx7Xm\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvfvWwucoz2AnoXS7g\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvgH6pVSdyEztHcbPN\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvgcTK17yYTm2t8zUA\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvgx2vtwp9FcqrRKUN\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvhNbNaPTNC851KiLZ\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvhpNxUk3FQE7iJxv2\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUviEgKTMF6StVt2ka8\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvibWfuRujfV2dtrLJ\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvj1ZaxCUv2mbrgacH\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvjSbxGb9YpL3ckkLe\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvjsQhEa6ryU65ZYTU\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvkEEm6fHDyrscV4Pj\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvkcJjinWjK5KSJn7t\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvkwehTUbyDeVJ7Lz4\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvmPgjTJuCoEtJdpPC\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvmj2BPkmXfSikM6H9\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvn8b9N6i53QngxWgo\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvnTvqxDohyyKySA6b\"}); used keyword rules",
+  "AI reading failed (401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFUvnsz4Eb2aA1zNxkva\"}); used keyword rules"
  ],
  "wild_year": [
   {
